@@ -1,0 +1,18 @@
+{
+  "host": "0.0.0.0",
+  "port": 8080,
+  "size_limit": 10737418240,
+  "white_list": [
+  ],
+  "black_list": [
+    "example3",
+    "example4"
+  ],
+  "allow_proxy_all": false,
+  "other_white_list": [
+  ],
+  "other_black_list": [
+    "gelbooru.com",
+    "example4"
+  ]
+}
